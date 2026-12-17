@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "dev.sofast.color-palette",
+      "title": "色板",
+      "version": "1.0.0",
+      "description": "按色板挑颜色、复制色值；画出色板的 WCAG 对比度图；输入两个颜色直接给对比度",
+      "author": "sofast",
+      "icon": "icon:color",
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.color-palette-1.0.0/dev.sofast.color-palette-1.0.0-macos-arm64.zip",
+          "sha256": "f69b3ddce73a56a4efc2e93c5aa5f6b6fa635ba6055833f86849807ccb34fb2c"
+        },
+        "windows-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.color-palette-1.0.0/dev.sofast.color-palette-1.0.0-windows-x64.zip",
+          "sha256": "c1c7e938592a1098f3ee1c9b3fe75ff471cd484136a7a2b5365ecb29d830cc9d"
+        }
+      }
+    },
+    {
+      "id": "dev.sofast.github-prs",
+      "title": "GitHub PR",
+      "version": "1.0.0",
+      "description": "看自己开着的 PR，复制链接，一键合并",
+      "author": "sofast",
+      "icon": "icon:git-pull-request",
+      "permissions": [
+        "net:api.github.com"
+      ],
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.github-prs-1.0.0/dev.sofast.github-prs-1.0.0-macos-arm64.zip",
+          "sha256": "7713223bc774bfeadcabfc1c33278528162e26b3a5e1f8aecc8576e0b3cce7c6"
+        },
+        "windows-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.github-prs-1.0.0/dev.sofast.github-prs-1.0.0-windows-x64.zip",
+          "sha256": "c2b3749ea53a15ad865754495fe6d06f2a3323a75e6db9cc3e63b3f02b7d745c"
+        }
+      }
+    },
+    {
+      "id": "dev.sofast.hello-swift",
+      "title": "你好（Swift 示例）",
+      "version": "1.0.0",
+      "description": "入门示例：列表 + 右侧详情、压入详情、表单、提示。",
+      "author": "sofast",
+      "icon": "icon:sparkles",
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.hello-swift-1.0.0/dev.sofast.hello-swift-1.0.0-macos-arm64.zip",
+          "sha256": "3940832f732e96fbfe44911fa6d3458e52b30e3c88294c469ba6b62c031c5d98"
+        }
+      }
+    },
+    {
+      "id": "dev.sofast.json-format",
+      "title": "JSON 格式化",
+      "version": "1.0.0",
+      "description": "把剪贴板里的 JSON 排成 2 个空格缩进，或者压成一行，结果写回剪贴板",
+      "author": "sofast",
+      "icon": "icon:code",
+      "permissions": [
+        "clipboard:read",
+        "clipboard:write"
+      ],
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.json-format-1.0.0/dev.sofast.json-format-1.0.0.zip",
+          "sha256": "01d2981582be04b7877ea6726bd7abfcfa8105ebf1ca7cc1f7ac3acc31b87254"
+        },
+        "macos-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.json-format-1.0.0/dev.sofast.json-format-1.0.0.zip",
+          "sha256": "01d2981582be04b7877ea6726bd7abfcfa8105ebf1ca7cc1f7ac3acc31b87254"
+        },
+        "windows-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.json-format-1.0.0/dev.sofast.json-format-1.0.0.zip",
+          "sha256": "01d2981582be04b7877ea6726bd7abfcfa8105ebf1ca7cc1f7ac3acc31b87254"
+        },
+        "windows-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.json-format-1.0.0/dev.sofast.json-format-1.0.0.zip",
+          "sha256": "01d2981582be04b7877ea6726bd7abfcfa8105ebf1ca7cc1f7ac3acc31b87254"
+        }
+      }
+    },
+    {
+      "id": "dev.sofast.mcp-filesystem",
+      "title": "文件系统（MCP）",
+      "version": "1.0.0",
+      "description": "把 MCP 官方的文件系统服务接进如快：读写文件、列目录、搜索……每个工具是一个命令，agent 也能调",
+      "author": "sofast",
+      "icon": "icon:folder",
+      "permissions": [
+        "net",
+        "fs:read:~",
+        "fs:write:~"
+      ],
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.mcp-filesystem-1.0.0/dev.sofast.mcp-filesystem-1.0.0.zip",
+          "sha256": "375afc1e6872fdb5e6eddc6d65f8064c95cee96716be36531fa29b511db62d20"
+        },
+        "macos-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.mcp-filesystem-1.0.0/dev.sofast.mcp-filesystem-1.0.0.zip",
+          "sha256": "375afc1e6872fdb5e6eddc6d65f8064c95cee96716be36531fa29b511db62d20"
+        },
+        "windows-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.mcp-filesystem-1.0.0/dev.sofast.mcp-filesystem-1.0.0.zip",
+          "sha256": "375afc1e6872fdb5e6eddc6d65f8064c95cee96716be36531fa29b511db62d20"
+        },
+        "windows-x64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.mcp-filesystem-1.0.0/dev.sofast.mcp-filesystem-1.0.0.zip",
+          "sha256": "375afc1e6872fdb5e6eddc6d65f8064c95cee96716be36531fa29b511db62d20"
+        }
+      }
+    },
+    {
+      "id": "dev.sofast.pomodoro",
+      "title": "番茄钟",
+      "version": "1.0.0",
+      "description": "专注倒计时：置顶浮窗显示剩余时间，到点系统通知提醒休息。演示触发器、hud、浮窗。",
+      "author": "sofast",
+      "icon": "icon:clock",
+      "permissions": [
+        "notify"
+      ],
+      "downloads": {
+        "macos-arm64": {
+          "url": "https://github.com/Blushyes/sofast-plugins/releases/download/dev.sofast.pomodoro-1.0.0/dev.sofast.pomodoro-1.0.0-macos-arm64.zip",
+          "sha256": "4577f1872c107e0f73dcf056c4779a9a3c7a63805c06e485942c5acbe3079208"
+        }
+      }
+    }
+  ]
+}
